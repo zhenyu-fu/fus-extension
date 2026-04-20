@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "来看评论区",
+  "version": "1.0",
+  "description": "屏蔽网页中的所有 Canvas 元素，通过强制隐藏并移除节点。",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://xueqiu.com/*",
+        "*://*.xueqiu.com/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

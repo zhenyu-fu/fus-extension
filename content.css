@@ -1,0 +1,16 @@
+/* 强制隐藏所有的 canvas 元素以及指定类名的元素，设置最高优先级 */
+/* 作用是在 JS 执行和 DOM 解析前避免这些元素在页面中闪烁出现 */
+canvas,
+img,
+.quote-container,
+.stock__side,
+.stickyFixed,
+.editor-container,
+.ai-card-banner,
+.chart-container-box,
+.stock-links,
+.stock-name,
+.stock-issues,
+.stock-operate {
+    display: none !important;
+}
